@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "author": "WaterFlowStudent",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp32", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-buzzer", "id": "buzzer", "top": 31.2, "left": 318.6, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "sensorSim",
+      "top": 121.4,
+      "left": 0,
+      "attrs": { "color": "red", "label": "Flow Simulator\n(Press rapidly)" }
+    },
+    {
+      "type": "board-ssd1306",
+      "id": "oled1",
+      "top": 195.14,
+      "left": 163.43,
+      "attrs": { "i2cAddress": "0x3c" }
+    }
+  ],
+  "connections": [
+    [ "buzzer:1", "esp32:D14", "green", [ "v0" ] ],
+    [ "oled1:VCC", "esp32:3V3", "red", [ "v0" ] ],
+    [ "oled1:GND", "esp32:GND.1", "black", [ "v0" ] ],
+    [ "oled1:SCL", "esp32:D22", "green", [ "v0" ] ],
+    [ "oled1:SDA", "esp32:D21", "green", [ "v0" ] ],
+    [ "sensorSim:1.l", "esp32:D27", "green", [ "h0" ] ],
+    [ "sensorSim:2.r", "esp32:3V3", "green", [ "h0" ] ],
+    [ "buzzer:2", "esp32:GND.2", "green", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}

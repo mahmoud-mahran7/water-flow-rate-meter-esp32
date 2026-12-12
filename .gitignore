@@ -1,0 +1,14 @@
+# PlatformIO / Arduino build output
+.pio/
+.vscode/
+build/
+*.bin
+*.elf
+
+# Local credentials (the sketch uses the public Wokwi-GUEST network; never commit real ones)
+secrets.h
+.env
+
+# OS
+.DS_Store
+Thumbs.db
